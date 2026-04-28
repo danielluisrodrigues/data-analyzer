@@ -1,0 +1,511 @@
+id;nome;email;cpf;telefone;cidade;valor;quantidade;categoria;data_compra;satisfacao
+378;Larissa Gomes;usuario377@empresa.com.br;TEXTO_INVALIDO_78;(11) 94438-2622;São Paulo;1505.55;39;Esportes;14-11-2024;5.5
+35;Maria Oliveira;usuario34@empresa.com.br;53640410454;(11) 99117-5722;Fortaleza;2279.58;50;Esportes;04-10-2024;0.5
+228;Bruno Araújo;usuario328@empresa.com.br;59827250815;(11) 91138-3044;Curitiba;108.71;23;Esportes;2024-04-23;4.9
+248;Amanda Dias;usuario247@empresa.com.br;537.808.783-51;(11) 92212-5543;Fortaleza;1298.61;5;Roupas;2024-09-08;
+85;Ricardo Almeida;usuario84@empresa.com.br;TEXTO_INVALIDO_38;5334769475;Rio de Janeiro;2277.2;9;Livros;2024-06-18;4.6
+333;Carlos Santos;usuario332@empresa.com.br;TEXTO_INVALIDO_31;7955985378;Brasília;312.83;1141;Eletrônicos;14-08-2024;
+186;Felipe Carvalho;usuario185@empresa.com.br;TEXTO_INVALIDO_79;(11) 91590-6893;São Paulo;1386.92;26;Esportes;;9.2
+252;Amanda Dias;usuario251@empresa.com.br;;(11) 96533-1701;Curitiba;2297.27;10;Roupas;13-03-2024;0.2
+211;Carlos Santos;usuario210@empresa.com.br;;(11) 93450-6354;Curitiba;4986.86;37;Roupas;2024-03-16;0.8
+68;Juliana Lima;usuario67@empresa.com.br;TEXTO_INVALIDO_7;6720572969;Salvador;2204.29;12;Livros;2024-05-16;7.3
+370;Maria Oliveira;usuario369@empresa.com.br;TEXTO_INVALIDO_25;2579418510;Fortaleza;;25;Alimentos;2024-03-05;6.0
+284;Bruno Araújo;usuario283@empresa.com.br;;(11) 94844-6113;Rio de Janeiro;857.2;;Livros;2024-05-16;
+427;Patrícia Mendes;usuario426@empresa.com.br;351.174.320-94;(11) 93376-6151;Salvador;1076.72;15;Livros;2024-04-21;
+11;Patrícia Mendes;;TEXTO_INVALIDO_65;3281169403;Recife;2979.23;8;Esportes;2024-11-13;
+499;Lucas Ferreira;usuario498@empresa.com.br;454.569.505-31;(11) 93416-4283;Porto Alegre;4290.23;10;Alimentos;;1.0
+388;Patrícia Mendes;usuario387@empresa.com.br;TEXTO_INVALIDO_52;(11) 97370-3153;Rio de Janeiro;1727.16;1901;Alimentos;2024-01-05;2.9
+275;;usuario274@empresa.com.br;TEXTO_INVALIDO_62;(11) 96940-3277;Manaus;869.31;8;Roupas;2024-04-17;0.8
+201;Beatriz Cardoso;usuario200@empresa.com.br;32862382312;9771121724;Recife;1501.08;;Eletrônicos;2024-01-08;2.8
+390;;usuario389@empresa.com.br;TEXTO_INVALIDO_55;;São Paulo;3503.79;28;Esportes;26-02-2024;2.8
+321;João Pereira;usuario320@empresa.com.br;;;Porto Alegre;3908.93;39;Roupas;2024-08-18;1.5
+417;Ana Silva;usuario416@empresa.com.br;80037883177;9585846518;Salvador;2620.62;12;Alimentos;2024-10-04;2.9
+113;Bruno Araújo;usuario112@empresa.com.br;TEXTO_INVALIDO_98;3346569443;Rio de Janeiro;1245.18;;Eletrônicos;2024-05-01;7.4
+89;Natália Rocha;;52120380726;6995554056;Curitiba;;4;Eletrônicos;2024-05-26;7.7
+496;Gabriel Ribeiro;usuario495@empresa.com.br;TEXTO_INVALIDO_37;(11) 99253-5406;Curitiba;166.93;12;Livros;2024-07-12;9.0
+245;Thiago Barbosa;usuario244@empresa.com.br;TEXTO_INVALIDO_50;(11) 93378-9690;São Paulo;1916.2;3;Esportes;2024-08-09;6.5
+290;Natália Rocha;usuario289@empresa.com.br;TEXTO_INVALIDO_67;7550942419;Rio de Janeiro;4035.37;25;Roupas;2024-02-24;9.7
+219;Ricardo Almeida;;TEXTO_INVALIDO_79;(11) 94783-4804;São Paulo;2388.25;46;Roupas;2024-03-11;2.3
+123;Pedro Souza;;;(11) 98428-1901;Belo Horizonte;3510.48;34;Alimentos;17-05-2024;1.2
+134;Amanda Dias;usuario299@empresa.com.br;TEXTO_INVALIDO_64;;Recife;4230.73;6;Alimentos;2024-09-17;5.6
+158;Ricardo Almeida;email_invalido_157;TEXTO_INVALIDO_8;4626454979;Manaus;2196.43;40;;2024-03-07;4.9
+181;Felipe Carvalho;usuario180@empresa.com.br;494.235.211-12;(11) 99263-7877;Manaus;3077.59;1588;Eletrônicos;2024-11-04;0.0
+288;Gabriel Ribeiro;usuario287@empresa.com.br;TEXTO_INVALIDO_9;8928367839;Porto Alegre;3010.15;13;;2024-09-05;4.4
+255;Ricardo Almeida;;10027271239;(11) 92460-5648;Brasília;3202.73;12;Eletrônicos;2024-11-09;6.3
+464;Fernanda Costa;usuario463@empresa.com.br;992.732.771-16;(11) 91630-4018;Brasília;;46;Alimentos;;8.5
+2;Juliana Lima;usuario1@empresa.com.br;61937947921;;Manaus;;25;Alimentos;2024-07-04;7.0
+80;Bruno Araújo;usuario79@empresa.com.br;526.697.415-98;7858674568;Manaus;2921.78;40;Livros;2024-01-17;7.0
+185;Gabriel Ribeiro;usuario239@empresa.com.br;240.757.925-63;9290622669;Brasília;2255.73;39;;2024-12-30;4.1
+272;João Pereira;usuario271@empresa.com.br;22758738654;(11) 96927-8872;Porto Alegre;3474.28;37;;2024-03-15;8.8
+281;Fernanda Costa;;TEXTO_INVALIDO_9;(11) 91438-3934;Salvador;490.7;50;Livros;2024-09-08;5.4
+304;Amanda Dias;usuario303@empresa.com.br;TEXTO_INVALIDO_92;(11) 99115-9638;Recife;405.12;9;Alimentos;2024-05-31;5.5
+33;Patrícia Mendes;usuario38@empresa.com.br;TEXTO_INVALIDO_57;;São Paulo;3277.36;17;Livros;2024-12-11;3.8
+483;Lucas Ferreira;usuario482@empresa.com.br;TEXTO_INVALIDO_11;;Brasília;2021.94;37;Eletrônicos;2024-06-08;8.3
+37;Lucas Ferreira;usuario36@empresa.com.br;954.594.583-41;(11) 93369-7284;Manaus;4321.49;27;Esportes;01-06-2024;5.8
+368;João Pereira;usuario367@empresa.com.br;299.829.246-76;1136346958;Rio de Janeiro;2748.25;29;Livros;2024-04-18;9.4
+70;Ricardo Almeida;usuario69@empresa.com.br;722.794.900-66;;Salvador;171.6;24;Eletrônicos;2024-07-22;2.8
+98;Felipe Carvalho;usuario97@empresa.com.br;TEXTO_INVALIDO_3;;São Paulo;86109.64;33;Livros;2024-02-24;5.2
+314;Gabriel Ribeiro;usuario313@empresa.com.br;539.523.519-68;8224988156;Brasília;;6;Livros;2024-02-01;0.4
+59;Amanda Dias;email_invalido_58;TEXTO_INVALIDO_44;9952125442;São Paulo;2202.71;24;Livros;2024-11-02;
+384;Ana Silva;usuario383@empresa.com.br;TEXTO_INVALIDO_96;(11) 99652-1693;Belo Horizonte;2622.35;9;Eletrônicos;2024-07-10;3.4
+495;Lucas Ferreira;email_invalido_494;423.523.331-34;(11) 94264-3901;Porto Alegre;2454.53;42;Roupas;;3.9
+401;Maria Oliveira;usuario400@empresa.com.br;TEXTO_INVALIDO_23;(11) 96486-3971;Belo Horizonte;3127.54;18;Alimentos;2024-12-30;7.9
+435;Beatriz Cardoso;usuario434@empresa.com.br;37032549491;(11) 95520-9676;Recife;3235.26;4;Esportes;21-02-2024;8.8
+463;Camila Rodrigues;usuario462@empresa.com.br;70203702009;;;2787.48;6;Esportes;2024-08-13;7.7
+237;Beatriz Cardoso;;TEXTO_INVALIDO_68;;Rio de Janeiro;2081.24;23;Esportes;2024-01-25;7.0
+79;Beatriz Cardoso;usuario78@empresa.com.br;;(11) 96456-8761;Belo Horizonte;1646.55;40;Alimentos;2024-09-17;7.1
+185;Camila Rodrigues;usuario184@empresa.com.br;;;Fortaleza;3560.91;12;Livros;;9.3
+30;Lucas Ferreira;;TEXTO_INVALIDO_36;;Porto Alegre;4343.62;37;Livros;2024-01-27;8.6
+404;Gabriel Ribeiro;usuario403@empresa.com.br;TEXTO_INVALIDO_8;5909476525;Fortaleza;3317.11;11;Alimentos;2024-01-07;8.1
+195;Ana Silva;email_invalido_194;357.861.817-20;(11) 97505-2687;Brasília;;6;Esportes;2024-07-18;2.5
+246;João Pereira;usuario245@empresa.com.br;TEXTO_INVALIDO_60;4217320974;Manaus;3391.81;1;Eletrônicos;;
+394;Juliana Lima;usuario393@empresa.com.br;85955183552;5172725742;Recife;2010.24;11;Esportes;2024-09-19;7.1
+280;Bruno Araújo;usuario279@empresa.com.br;65794465523;(11) 97958-9177;Manaus;4006.91;43;Livros;2024-03-16;1.1
+189;Maria Oliveira;usuario188@empresa.com.br;421.462.323-83;(11) 94115-9175;Curitiba;1041.83;40;Eletrônicos;05-12-2024;0.1
+27;Larissa Gomes;usuario26@empresa.com.br;927.651.893-71;(11) 95397-6280;Rio de Janeiro;3754.88;22;;2024-04-18;2.6
+180;Larissa Gomes;usuario179@empresa.com.br;TEXTO_INVALIDO_73;8822438146;Curitiba;4337.84;39;Esportes;2024-12-03;1.7
+110;Natália Rocha;email_invalido_109;TEXTO_INVALIDO_24;(11) 94228-8496;Brasília;2988.88;23;Livros;2024-12-27;9.2
+408;Beatriz Cardoso;usuario407@empresa.com.br;TEXTO_INVALIDO_90;6717968085;Recife;759.43;38;Eletrônicos;2024-08-25;
+367;Rafael Martins;usuario366@empresa.com.br;TEXTO_INVALIDO_1;8785139521;;;29;Livros;2024-02-11;9.4
+212;;usuario211@empresa.com.br;;(11) 93136-3209;Curitiba;988.54;16;Alimentos;2024-10-21;
+81;Gabriel Ribeiro;email_invalido_80;TEXTO_INVALIDO_53;(11) 98726-2020;Recife;3314.51;12;Esportes;2024-12-14;6.9
+22;Fernanda Costa;usuario21@empresa.com.br;;(11) 99890-8633;Curitiba;3851.28;;Esportes;29-06-2024;3.9
+110;Amanda Dias;;TEXTO_INVALIDO_26;4905874257;Porto Alegre;1377.36;24;Roupas;;7.3
+305;Larissa Gomes;usuario304@empresa.com.br;;6383227541;Rio de Janeiro;;12;Eletrônicos;2024-06-01;7.2
+372;Juliana Lima;usuario371@empresa.com.br;TEXTO_INVALIDO_29;6977769260;Belo Horizonte;1693.68;49;Eletrônicos;2024-12-22;7.0
+14;Gabriel Ribeiro;usuario13@empresa.com.br;;(11) 93143-5291;Brasília;58.25;10;Alimentos;06-03-2024;
+94;Bruno Araújo;;TEXTO_INVALIDO_25;;Manaus;948.93;36;Roupas;2024-01-08;1.9
+219;;usuario224@empresa.com.br;TEXTO_INVALIDO_43;1210588114;Belo Horizonte;3308.01;36;Livros;2024-01-19;
+122;Larissa Gomes;usuario121@empresa.com.br;TEXTO_INVALIDO_99;(11) 97590-2350;Recife;1556.44;10;Livros;2024-11-28;0.7
+458;Maria Oliveira;usuario457@empresa.com.br;TEXTO_INVALIDO_64;8788600364;Curitiba;1841.0;16;Alimentos;2024-02-23;
+136;Lucas Ferreira;email_invalido_135;TEXTO_INVALIDO_90;1139082827;Manaus;4684.07;16;Alimentos;2024-02-15;6.7
+47;João Pereira;usuario46@empresa.com.br;TEXTO_INVALIDO_12;1091729577;Curitiba;1033.98;38;Roupas;01-11-2024;
+478;Gabriel Ribeiro;;TEXTO_INVALIDO_34;7061182783;Fortaleza;1348.9;3;Livros;2024-10-01;6.3
+51;;usuario50@empresa.com.br;;;Belo Horizonte;2812.32;23;Livros;2024-05-27;3.5
+38;Amanda Dias;usuario37@empresa.com.br;63873621917;(11) 96272-4090;Curitiba;3879.97;46;Livros;2024-11-29;5.0
+144;;usuario143@empresa.com.br;481.120.445-48;(11) 99054-2609;Curitiba;2221.12;27;Eletrônicos;2024-07-27;7.6
+139;Lucas Ferreira;usuario138@empresa.com.br;;(11) 99043-3516;São Paulo;3313.48;2;Alimentos;2024-02-29;4.0
+124;Gabriel Ribeiro;usuario123@empresa.com.br;;5625980561;Salvador;842.74;37;Eletrônicos;2024-01-23;0.1
+416;Rafael Martins;usuario415@empresa.com.br;790.516.369-76;9539419788;Belo Horizonte;2896.1;884;Esportes;2024-04-20;9.5
+289;;email_invalido_288;364.908.922-45;4661549914;Brasília;;20;Livros;2024-02-16;8.4
+369;Ana Silva;email_invalido_368;TEXTO_INVALIDO_50;8410598437;Salvador;3834.02;25;Livros;2024-08-11;2.2
+115;Fernanda Costa;usuario114@empresa.com.br;TEXTO_INVALIDO_32;8199372599;Manaus;1882.11;50;Esportes;2024-07-07;4.9
+16;Amanda Dias;usuario15@empresa.com.br;TEXTO_INVALIDO_30;(11) 94164-7528;Rio de Janeiro;3210.99;35;Eletrônicos;2024-04-01;9.8
+69;Ricardo Almeida;usuario68@empresa.com.br;53293566320;6611356986;Fortaleza;2241.18;40;Alimentos;2024-01-30;
+1;;usuario0@empresa.com.br;854.204.792-79;;São Paulo;3014.07;45;Roupas;2024-01-04;1.6
+362;Pedro Souza;usuario361@empresa.com.br;TEXTO_INVALIDO_47;3905225852;Belo Horizonte;3408.52;43;Eletrônicos;30-12-2024;4.0
+54;Gabriel Ribeiro;usuario53@empresa.com.br;36943046445;5783809766;Porto Alegre;2639.4;39;Roupas;2024-03-11;2.9
+291;Natália Rocha;;TEXTO_INVALIDO_90;7115094199;Porto Alegre;1821.36;2;Esportes;;8.0
+473;Juliana Lima;usuario472@empresa.com.br;TEXTO_INVALIDO_22;;Recife;2446.95;19;Esportes;2024-03-05;2.9
+286;;usuario285@empresa.com.br;92574551503;9984890483;Rio de Janeiro;2836.48;23;Alimentos;2024-12-05;2.0
+66;Camila Rodrigues;usuario298@empresa.com.br;TEXTO_INVALIDO_37;9275186009;Fortaleza;4972.88;43;Livros;;2.3
+393;Fernanda Costa;;663.828.358-81;9138589488;Rio de Janeiro;;33;Roupas;2024-03-07;9.6
+84;Pedro Souza;;414.263.515-97;(11) 96095-2923;Porto Alegre;4787.23;39;Esportes;2024-12-06;7.6
+371;Thiago Barbosa;usuario370@empresa.com.br;75364695991;2217162916;São Paulo;4951.77;46;Roupas;2024-07-11;
+5;Fernanda Costa;usuario4@empresa.com.br;;;Belo Horizonte;327.0;34;Esportes;28-02-2024;5.4
+449;Larissa Gomes;usuario448@empresa.com.br;TEXTO_INVALIDO_68;(11) 92028-3858;Salvador;2302.81;49;Livros;;4.8
+182;Gabriel Ribeiro;usuario181@empresa.com.br;68110119458;(11) 98899-7246;Manaus;2390.93;19;Esportes;2024-12-29;0.1
+381;Rafael Martins;;84225610750;(11) 92623-1785;Fortaleza;3392.28;26;Roupas;2024-12-31;1.3
+308;Amanda Dias;usuario307@empresa.com.br;73822339761;(11) 94298-5830;Fortaleza;;27;Esportes;2024-05-28;
+254;Patrícia Mendes;usuario253@empresa.com.br;TEXTO_INVALIDO_98;;Rio de Janeiro;2081.62;29;Esportes;;
+456;Pedro Souza;;;4484778286;Fortaleza;2766.95;45;Livros;01-03-2024;9.8
+161;;usuario160@empresa.com.br;;(11) 92489-5990;Recife;4752.27;;Livros;2024-11-03;6.6
+112;Juliana Lima;usuario111@empresa.com.br;TEXTO_INVALIDO_65;7406913885;Brasília;163.99;18;Alimentos;2024-09-10;1.1
+485;;usuario484@empresa.com.br;922.637.598-27;7644679689;Porto Alegre;3602.52;21;Alimentos;2024-05-28;2.0
+170;Larissa Gomes;;;3290101581;Curitiba;4326.1;35;Livros;2024-12-17;4.6
+320;João Pereira;usuario319@empresa.com.br;57763757607;(11) 91659-9565;Salvador;1476.97;792;Esportes;2024-06-05;2.2
+184;Natália Rocha;usuario183@empresa.com.br;TEXTO_INVALIDO_95;(11) 92951-4764;Belo Horizonte;3932.54;44;Roupas;2024-02-16;4.7
+15;Carlos Santos;usuario14@empresa.com.br;355.782.205-55;4993808565;Belo Horizonte;;27;Roupas;2024-02-25;0.4
+135;Fernanda Costa;usuario134@empresa.com.br;TEXTO_INVALIDO_47;5728897164;Belo Horizonte;2189.97;21;Esportes;2024-07-01;5.9
+364;Lucas Ferreira;usuario363@empresa.com.br;483.290.820-27;(11) 93981-9234;Brasília;1012.69;13;Livros;2024-02-25;1.7
+328;Amanda Dias;usuario327@empresa.com.br;96473693630;7909686474;;58676.8;32;Esportes;2024-11-29;
+500;Juliana Lima;usuario499@empresa.com.br;TEXTO_INVALIDO_60;5706531945;Belo Horizonte;1423.14;39;Eletrônicos;2024-10-27;
+227;Lucas Ferreira;usuario226@empresa.com.br;TEXTO_INVALIDO_34;(11) 96797-3125;Brasília;2467.6;46;Roupas;;
+31;;usuario30@empresa.com.br;TEXTO_INVALIDO_88;;Manaus;1248.47;39;Roupas;2024-08-14;5.9
+57;Felipe Carvalho;email_invalido_56;TEXTO_INVALIDO_10;(11) 99095-8601;Manaus;2826.81;41;Livros;;3.0
+366;Bruno Araújo;usuario365@empresa.com.br;63251028973;9483870638;Rio de Janeiro;93527.08;9;;2024-12-24;2.5
+270;Amanda Dias;usuario269@empresa.com.br;50555247448;(11) 97944-7786;Manaus;1523.12;22;Esportes;28-07-2024;2.7
+441;Amanda Dias;usuario440@empresa.com.br;TEXTO_INVALIDO_38;3853234069;Porto Alegre;2274.75;8;Alimentos;;8.3
+215;Camila Rodrigues;;TEXTO_INVALIDO_2;;Salvador;;15;Esportes;10-06-2024;6.0
+179;Ricardo Almeida;usuario178@empresa.com.br;TEXTO_INVALIDO_16;5781753301;Brasília;4168.49;588;Esportes;2024-01-21;1.5
+53;Ricardo Almeida;usuario52@empresa.com.br;TEXTO_INVALIDO_52;;São Paulo;1887.21;20;Esportes;2024-03-20;6.2
+166;Ricardo Almeida;usuario165@empresa.com.br;TEXTO_INVALIDO_19;2267619081;São Paulo;3084.38;15;Esportes;2024-12-22;6.6
+266;Pedro Souza;usuario265@empresa.com.br;TEXTO_INVALIDO_99;5932075590;Belo Horizonte;2681.23;46;Roupas;11-06-2024;4.4
+345;Amanda Dias;usuario344@empresa.com.br;;2793955743;Recife;56947.51;48;;2024-06-22;4.3
+407;Patrícia Mendes;;654.209.166-37;(11) 96064-4075;São Paulo;2854.91;31;Alimentos;2024-07-01;9.6
+460;Carlos Santos;usuario459@empresa.com.br;TEXTO_INVALIDO_64;;Brasília;60286.51;4;Eletrônicos;2024-01-14;7.5
+342;Bruno Araújo;usuario341@empresa.com.br;;6562188890;Curitiba;3109.42;27;Livros;2024-04-01;2.7
+322;Felipe Carvalho;usuario321@empresa.com.br;54647890705;(11) 98259-5544;Belo Horizonte;3982.83;8;Eletrônicos;2024-10-22;9.6
+340;Felipe Carvalho;usuario339@empresa.com.br;TEXTO_INVALIDO_6;3522545423;Porto Alegre;275.76;33;Livros;28-08-2024;6.1
+62;Fernanda Costa;usuario61@empresa.com.br;285.951.809-89;2879792991;Curitiba;3764.43;16;Livros;2024-12-13;9.8
+287;Amanda Dias;usuario286@empresa.com.br;TEXTO_INVALIDO_3;3144063281;Brasília;4046.58;37;Eletrônicos;2024-03-16;7.5
+121;Rafael Martins;usuario120@empresa.com.br;753.708.172-77;2359239702;Manaus;872.12;5;;;0.4
+42;Amanda Dias;usuario41@empresa.com.br;493.973.594-23;(11) 96881-5847;Porto Alegre;91501.88;;Eletrônicos;2024-05-26;2.3
+355;;usuario354@empresa.com.br;94900959864;(11) 92668-9784;Manaus;3003.34;44;Roupas;2024-12-18;8.5
+268;Natália Rocha;usuario267@empresa.com.br;TEXTO_INVALIDO_94;7193796102;Brasília;2759.29;15;Eletrônicos;2024-04-09;2.2
+311;Gabriel Ribeiro;usuario310@empresa.com.br;36777913794;(11) 91297-6878;Salvador;4298.71;22;Esportes;2024-09-06;3.4
+100;Larissa Gomes;usuario99@empresa.com.br;988.808.680-70;(11) 92218-5593;Manaus;4253.63;924;Livros;2024-10-15;8.3
+466;Ana Silva;email_invalido_465;;1109673244;Salvador;2545.83;14;Esportes;;3.8
+332;Patrícia Mendes;;183.685.927-13;8256557537;Curitiba;323.59;;Eletrônicos;2024-06-20;2.5
+309;Felipe Carvalho;usuario308@empresa.com.br;TEXTO_INVALIDO_63;(11) 91994-9655;;1346.57;8;Alimentos;2024-03-23;1.9
+121;Rafael Martins;usuario120@empresa.com.br;753.708.172-77;2359239702;Manaus;872.12;5;;;0.4
+375;Maria Oliveira;usuario374@empresa.com.br;TEXTO_INVALIDO_84;(11) 98292-7018;;3210.63;38;Esportes;2024-02-18;1.8
+451;Pedro Souza;email_invalido_450;TEXTO_INVALIDO_94;1276466636;Rio de Janeiro;87496.75;41;Roupas;2024-07-12;6.4
+64;Bruno Araújo;usuario63@empresa.com.br;80422233545;(11) 97326-2337;São Paulo;3576.37;3;Livros;27-12-2024;6.2
+479;Patrícia Mendes;email_invalido_478;TEXTO_INVALIDO_93;;Salvador;2768.94;24;Roupas;2024-04-27;1.6
+242;Lucas Ferreira;usuario241@empresa.com.br;TEXTO_INVALIDO_69;7308743495;Brasília;1771.04;11;Esportes;2024-10-15;6.3
+382;Carlos Santos;usuario381@empresa.com.br;TEXTO_INVALIDO_48;7909326720;Belo Horizonte;2348.64;34;Roupas;2024-06-05;3.1
+406;Pedro Souza;usuario405@empresa.com.br;194.634.486-26;1240504531;Recife;;42;Livros;2024-11-27;2.7
+472;Patrícia Mendes;usuario471@empresa.com.br;TEXTO_INVALIDO_6;6199833952;Manaus;1743.25;32;Roupas;2024-11-06;9.2
+477;João Pereira;usuario476@empresa.com.br;TEXTO_INVALIDO_97;7215560350;Fortaleza;1601.34;46;Livros;2024-11-03;2.3
+487;Pedro Souza;usuario486@empresa.com.br;;(11) 95656-7982;Porto Alegre;4672.2;13;Roupas;2024-04-01;1.0
+165;Bruno Araújo;usuario164@empresa.com.br;827.765.282-74;(11) 96281-2890;Recife;3339.11;35;Livros;2024-01-13;0.5
+157;Lucas Ferreira;usuario156@empresa.com.br;TEXTO_INVALIDO_55;1197092148;Belo Horizonte;4775.89;24;Roupas;2024-08-21;3.9
+36;Rafael Martins;usuario35@empresa.com.br;TEXTO_INVALIDO_27;(11) 93146-5719;Brasília;3048.27;36;;2024-02-28;1.2
+318;Felipe Carvalho;usuario317@empresa.com.br;782.903.934-83;8363081382;Curitiba;970.85;10;Livros;07-03-2024;4.5
+159;Maria Oliveira;usuario158@empresa.com.br;81631159274;3426709025;Salvador;3095.01;31;Livros;2024-11-09;
+361;Bruno Araújo;usuario360@empresa.com.br;91550786296;;Rio de Janeiro;979.2;49;Esportes;2024-07-07;6.5
+334;João Pereira;usuario333@empresa.com.br;TEXTO_INVALIDO_38;2725215636;Fortaleza;3302.02;1286;Livros;2024-06-22;6.8
+430;João Pereira;usuario429@empresa.com.br;TEXTO_INVALIDO_14;;;55256.78;28;Eletrônicos;2024-07-07;5.4
+106;Maria Oliveira;usuario105@empresa.com.br;TEXTO_INVALIDO_53;2300656317;Belo Horizonte;379.09;26;Livros;2024-07-03;8.1
+202;Ana Silva;usuario201@empresa.com.br;TEXTO_INVALIDO_89;(11) 93539-7084;Curitiba;3097.04;41;Alimentos;2024-02-24;2.3
+210;Natália Rocha;usuario209@empresa.com.br;;9750444358;Fortaleza;;28;Eletrônicos;2024-11-30;9.3
+276;Maria Oliveira;;16147161098;(11) 91537-9412;Brasília;340.57;8;Roupas;2024-12-09;0.9
+149;Patrícia Mendes;usuario148@empresa.com.br;TEXTO_INVALIDO_84;(11) 95843-5250;Fortaleza;;13;Roupas;2024-08-31;6.7
+337;Amanda Dias;usuario336@empresa.com.br;89793666575;7941110142;Belo Horizonte;4553.61;41;Roupas;2024-09-03;9.5
+319;Natália Rocha;usuario318@empresa.com.br;TEXTO_INVALIDO_34;(11) 97937-8210;Brasília;822.59;30;Esportes;18-04-2024;0.3
+283;Thiago Barbosa;usuario282@empresa.com.br;35144248125;(11) 97412-5315;Fortaleza;4889.14;;Alimentos;2024-01-14;6.3
+45;Natália Rocha;usuario44@empresa.com.br;TEXTO_INVALIDO_48;(11) 94830-8724;;4577.13;30;Alimentos;24-01-2024;3.0
+348;Maria Oliveira;usuario347@empresa.com.br;TEXTO_INVALIDO_27;(11) 94369-6075;Brasília;1558.47;30;Eletrônicos;2024-07-23;2.5
+450;Ricardo Almeida;usuario449@empresa.com.br;TEXTO_INVALIDO_100;2113367267;Manaus;3091.2;;Roupas;2024-09-12;4.8
+86;Patrícia Mendes;usuario85@empresa.com.br;TEXTO_INVALIDO_97;(11) 97643-8007;Rio de Janeiro;4908.61;1;Roupas;2024-06-17;7.2
+194;Ricardo Almeida;usuario193@empresa.com.br;TEXTO_INVALIDO_54;7750131975;Rio de Janeiro;1574.28;39;Alimentos;2024-07-04;5.2
+1;;usuario0@empresa.com.br;854.204.792-79;;São Paulo;3014.07;45;Roupas;2024-01-04;1.6
+398;Beatriz Cardoso;usuario397@empresa.com.br;246.173.536-41;(11) 97594-2642;Belo Horizonte;3020.43;;Eletrônicos;2024-05-17;6.3
+285;;usuario284@empresa.com.br;TEXTO_INVALIDO_42;(11) 99001-2639;Curitiba;3826.87;24;Roupas;2024-02-08;5.4
+360;Felipe Carvalho;usuario359@empresa.com.br;TEXTO_INVALIDO_23;(11) 98596-6011;Fortaleza;1672.84;13;;2024-07-10;9.3
+220;Camila Rodrigues;usuario219@empresa.com.br;787.307.875-36;;Brasília;1631.23;26;Esportes;2024-06-09;9.4
+446;Fernanda Costa;usuario445@empresa.com.br;TEXTO_INVALIDO_20;(11) 96093-1105;Manaus;10.18;7;Eletrônicos;2024-08-15;9.3
+74;Larissa Gomes;usuario73@empresa.com.br;TEXTO_INVALIDO_33;(11) 95496-3050;Manaus;851.49;43;Esportes;2024-01-22;0.3
+119;Beatriz Cardoso;usuario118@empresa.com.br;TEXTO_INVALIDO_18;3908281627;Manaus;82501.01;41;Livros;2024-04-21;
+127;Patrícia Mendes;;TEXTO_INVALIDO_95;1446457642;Curitiba;4863.07;3;Esportes;2024-08-22;0.8
+104;Gabriel Ribeiro;usuario103@empresa.com.br;TEXTO_INVALIDO_47;(11) 95040-9123;Curitiba;43.77;25;Alimentos;2024-11-29;1.4
+374;Gabriel Ribeiro;usuario373@empresa.com.br;157.198.464-70;(11) 91859-2922;Salvador;3138.59;;Livros;2024-03-29;3.8
+101;Patrícia Mendes;usuario100@empresa.com.br;TEXTO_INVALIDO_89;9479654136;Fortaleza;;39;Alimentos;;9.9
+297;Natália Rocha;usuario296@empresa.com.br;74468834529;(11) 96296-7513;Fortaleza;1288.57;;Roupas;2024-11-06;9.7
+234;Amanda Dias;usuario233@empresa.com.br;39280690338;3291300350;Brasília;4013.73;20;Livros;2024-03-14;6.2
+129;Thiago Barbosa;usuario128@empresa.com.br;TEXTO_INVALIDO_58;(11) 95341-2964;Porto Alegre;211.25;6;Alimentos;02-06-2024;9.9
+267;Carlos Santos;usuario266@empresa.com.br;TEXTO_INVALIDO_19;(11) 99845-3663;Rio de Janeiro;2502.09;21;Esportes;2024-12-27;9.0
+230;Bruno Araújo;;960.131.447-58;4618105265;Fortaleza;3913.9;46;Livros;2024-07-09;9.5
+323;Larissa Gomes;usuario322@empresa.com.br;644.284.119-45;2907951048;Manaus;2462.45;12;Esportes;2024-02-28;5.4
+457;Gabriel Ribeiro;usuario456@empresa.com.br;194.702.110-39;(11) 99785-1750;São Paulo;293.85;19;Alimentos;2024-05-29;4.0
+279;Pedro Souza;usuario278@empresa.com.br;975.538.293-18;8741405405;Salvador;2463.33;43;Eletrônicos;2024-10-29;7.4
+171;Carlos Santos;email_invalido_170;172.688.941-39;7045736747;Fortaleza;;42;Eletrônicos;2024-12-24;3.6
+445;;usuario444@empresa.com.br;TEXTO_INVALIDO_59;1363608048;Rio de Janeiro;1459.98;4;Esportes;2024-01-28;5.2
+9;Lucas Ferreira;usuario437@empresa.com.br;TEXTO_INVALIDO_22;4329701564;Salvador;4949.07;24;Alimentos;2024-09-22;8.6
+396;Fernanda Costa;usuario395@empresa.com.br;TEXTO_INVALIDO_42;2526788512;Porto Alegre;2691.57;50;Livros;2024-11-16;5.5
+198;Ricardo Almeida;usuario197@empresa.com.br;TEXTO_INVALIDO_49;(11) 92297-7917;Recife;4039.8;48;Alimentos;2024-04-03;1.1
+82;Pedro Souza;usuario81@empresa.com.br;404.889.395-36;7395219544;Recife;1374.55;25;Livros;2024-03-15;2.9
+72;Lucas Ferreira;usuario71@empresa.com.br;TEXTO_INVALIDO_90;8703867299;Rio de Janeiro;1191.31;37;Esportes;2024-02-03;10.0
+154;;usuario153@empresa.com.br;TEXTO_INVALIDO_28;1725783958;São Paulo;3858.54;4;Eletrônicos;;
+271;Natália Rocha;usuario270@empresa.com.br;290.952.490-47;(11) 91691-5947;Porto Alegre;1130.36;20;Livros;2024-05-27;4.9
+226;Beatriz Cardoso;usuario225@empresa.com.br;TEXTO_INVALIDO_71;;Rio de Janeiro;2639.99;40;Esportes;2024-02-14;6.9
+241;Carlos Santos;usuario240@empresa.com.br;TEXTO_INVALIDO_15;(11) 92311-3327;Recife;3896.56;40;Livros;2024-12-08;
+353;Gabriel Ribeiro;usuario483@empresa.com.br;314.873.675-72;(11) 96128-4862;Brasília;4963.85;45;Roupas;2024-03-03;4.4
+105;Juliana Lima;usuario104@empresa.com.br;507.426.398-98;4358554365;Porto Alegre;578.3;35;Esportes;;9.4
+298;Carlos Santos;;TEXTO_INVALIDO_49;(11) 97466-7076;Recife;58968.61;22;Roupas;2024-08-09;1.2
+103;Thiago Barbosa;usuario102@empresa.com.br;18702728618;(11) 92524-6315;São Paulo;432.65;16;Roupas;2024-05-17;4.9
+189;Maria Oliveira;usuario188@empresa.com.br;421.462.323-83;(11) 94115-9175;Curitiba;1041.83;40;Eletrônicos;05-12-2024;0.1
+356;Felipe Carvalho;usuario355@empresa.com.br;98094186488;1057087328;;1189.62;6;Alimentos;2024-07-11;0.4
+420;Larissa Gomes;usuario419@empresa.com.br;TEXTO_INVALIDO_43;(11) 98045-4962;Fortaleza;4144.46;9;Livros;2024-06-11;4.4
+476;;;TEXTO_INVALIDO_27;5461666715;Manaus;3192.2;12;Roupas;2024-09-07;3.9
+46;Thiago Barbosa;email_invalido_45;87077371800;(11) 93531-7797;Brasília;1405.9;29;Alimentos;2024-10-05;6.4
+437;Amanda Dias;email_invalido_436;;(11) 96473-1341;Porto Alegre;3803.7;1221;Esportes;;4.7
+147;Gabriel Ribeiro;usuario146@empresa.com.br;TEXTO_INVALIDO_99;4439688162;Manaus;4835.45;25;Livros;2024-12-12;6.2
+29;Thiago Barbosa;usuario28@empresa.com.br;TEXTO_INVALIDO_35;(11) 94777-2976;Salvador;3813.33;31;Esportes;2024-05-24;8.3
+474;João Pereira;usuario473@empresa.com.br;19719753809;9560201622;Rio de Janeiro;3723.94;11;Alimentos;2024-12-10;7.1
+56;Bruno Araújo;;TEXTO_INVALIDO_32;(11) 97560-9584;Porto Alegre;3897.8;34;Alimentos;2024-11-26;2.4
+436;Beatriz Cardoso;email_invalido_435;TEXTO_INVALIDO_89;(11) 94370-3802;Salvador;1447.01;879;Esportes;2024-12-18;3.2
+405;Fernanda Costa;usuario404@empresa.com.br;TEXTO_INVALIDO_39;(11) 96526-8274;São Paulo;4406.97;855;Eletrônicos;2024-08-20;8.3
+32;Carlos Santos;usuario31@empresa.com.br;TEXTO_INVALIDO_98;(11) 94457-5335;Belo Horizonte;791.1;31;Roupas;2024-08-20;
+392;Felipe Carvalho;usuario391@empresa.com.br;TEXTO_INVALIDO_27;(11) 92429-2742;Manaus;4561.76;46;Eletrônicos;2024-06-24;4.7
+259;Felipe Carvalho;email_invalido_258;TEXTO_INVALIDO_79;1986563860;Recife;2961.99;47;Roupas;2024-04-23;5.9
+351;;;TEXTO_INVALIDO_87;6932017991;Curitiba;;21;Livros;07-10-2024;7.1
+34;;usuario33@empresa.com.br;11075321966;;Manaus;;37;Roupas;2024-05-22;5.9
+6;João Pereira;;484.264.849-19;(11) 92525-6536;Manaus;2162.3;28;Eletrônicos;2024-07-28;7.2
+312;;usuario311@empresa.com.br;254.973.806-75;9359156230;Rio de Janeiro;3052.18;36;Eletrônicos;15-04-2024;1.6
+61;Larissa Gomes;;TEXTO_INVALIDO_66;(11) 96940-6060;Curitiba;968.11;19;Eletrônicos;2024-09-26;
+126;Lucas Ferreira;usuario125@empresa.com.br;TEXTO_INVALIDO_2;(11) 95777-5979;Curitiba;2471.87;35;Roupas;2024-01-13;3.5
+347;Lucas Ferreira;;666.281.132-98;1115270523;Fortaleza;3301.25;;Roupas;2024-07-19;1.1
+143;João Pereira;usuario142@empresa.com.br;TEXTO_INVALIDO_13;9075121701;Porto Alegre;3048.72;1064;Esportes;2024-01-20;8.8
+73;Gabriel Ribeiro;usuario72@empresa.com.br;;3758823240;Recife;3903.51;9;Eletrônicos;2024-06-04;3.2
+193;Patrícia Mendes;usuario192@empresa.com.br;47838730111;(11) 97746-2986;Manaus;3249.16;23;Esportes;2024-02-10;2.9
+452;Rafael Martins;usuario451@empresa.com.br;306.859.265-65;1825904244;Rio de Janeiro;4467.52;35;Alimentos;2024-11-24;1.9
+341;Larissa Gomes;usuario340@empresa.com.br;TEXTO_INVALIDO_23;(11) 97125-9609;Brasília;3194.15;14;Roupas;2024-04-21;8.9
+157;Amanda Dias;usuario260@empresa.com.br;TEXTO_INVALIDO_4;8314908641;Salvador;16.8;45;Eletrônicos;2024-12-23;5.4
+409;Pedro Souza;usuario408@empresa.com.br;TEXTO_INVALIDO_84;(11) 93638-9218;Manaus;1713.66;24;Livros;;6.8
+425;Fernanda Costa;usuario424@empresa.com.br;22684023520;(11) 95822-8652;Brasília;4612.52;46;Livros;2024-10-27;7.9
+91;Pedro Souza;usuario90@empresa.com.br;36953710357;1484664056;Fortaleza;4446.32;39;Esportes;2024-05-05;4.0
+432;João Pereira;usuario431@empresa.com.br;589.777.601-45;(11) 98908-4700;Porto Alegre;4179.36;14;Eletrônicos;07-01-2024;4.7
+262;Maria Oliveira;usuario261@empresa.com.br;18298921640;(11) 96963-1844;Salvador;;46;Roupas;2024-10-03;
+434;João Pereira;email_invalido_433;TEXTO_INVALIDO_96;(11) 91271-8550;São Paulo;1766.26;23;Roupas;2024-06-19;
+488;Beatriz Cardoso;usuario487@empresa.com.br;TEXTO_INVALIDO_76;9200079312;São Paulo;465.78;11;Eletrônicos;2024-01-27;8.1
+349;Rafael Martins;usuario348@empresa.com.br;TEXTO_INVALIDO_95;;Brasília;3963.81;12;Roupas;2024-08-22;6.6
+8;Pedro Souza;;;(11) 94608-1117;São Paulo;4299.58;43;Esportes;2024-10-19;2.4
+120;Natália Rocha;usuario119@empresa.com.br;54793883581;6359201693;Curitiba;3041.89;43;Roupas;2024-07-19;0.5
+338;Juliana Lima;usuario337@empresa.com.br;TEXTO_INVALIDO_1;(11) 92208-6863;;980.07;3;Roupas;2024-05-14;3.4
+232;Larissa Gomes;email_invalido_231;95247043558;6726435900;Rio de Janeiro;1569.28;14;Roupas;2024-08-13;2.7
+162;Pedro Souza;;52090304639;(11) 97125-2741;;3587.11;40;Eletrônicos;2024-08-22;1.9
+150;Thiago Barbosa;email_invalido_149;;(11) 95237-3999;Salvador;1124.41;22;Esportes;2024-08-28;
+324;Maria Oliveira;email_invalido_323;TEXTO_INVALIDO_87;(11) 96329-3973;;1607.01;25;Eletrônicos;;6.0
+394;Juliana Lima;usuario393@empresa.com.br;85955183552;5172725742;Recife;2010.24;11;Esportes;2024-09-19;7.1
+232;Natália Rocha;email_invalido_301;TEXTO_INVALIDO_83;(11) 91909-2158;Manaus;898.27;6;;2024-07-25;7.5
+471;Natália Rocha;usuario470@empresa.com.br;TEXTO_INVALIDO_11;(11) 91127-7060;Brasília;2548.25;7;Livros;2024-09-25;8.4
+358;Larissa Gomes;usuario357@empresa.com.br;18615887635;1826632812;Belo Horizonte;876.64;14;Eletrônicos;2024-03-25;2.4
+250;Gabriel Ribeiro;usuario249@empresa.com.br;TEXTO_INVALIDO_9;(11) 91054-7298;Brasília;4958.09;4;Eletrônicos;2024-06-23;
+330;Felipe Carvalho;usuario329@empresa.com.br;940.753.505-24;3121762474;Manaus;885.89;9;Esportes;2024-05-20;6.8
+14;Patrícia Mendes;usuario16@empresa.com.br;TEXTO_INVALIDO_15;(11) 94114-5173;;4034.49;48;Alimentos;2024-06-18;6.6
+207;Gabriel Ribeiro;usuario206@empresa.com.br;TEXTO_INVALIDO_74;(11) 98515-7997;Belo Horizonte;2528.42;39;Alimentos;2024-06-15;4.1
+131;Patrícia Mendes;email_invalido_130;TEXTO_INVALIDO_7;(11) 98096-7471;Fortaleza;1081.43;10;Esportes;2024-09-12;5.5
+282;Ana Silva;usuario281@empresa.com.br;;(11) 92951-7285;Fortaleza;;50;Roupas;18-07-2024;1.1
+88;Maria Oliveira;usuario87@empresa.com.br;TEXTO_INVALIDO_47;;São Paulo;1018.76;34;Roupas;2024-09-18;0.6
+108;Ana Silva;usuario107@empresa.com.br;187.218.951-28;(11) 96620-8460;Recife;2196.45;20;Eletrônicos;;1.1
+92;Carlos Santos;email_invalido_91;TEXTO_INVALIDO_30;2377246195;Belo Horizonte;2073.67;38;Roupas;2024-09-10;
+296;Rafael Martins;email_invalido_295;TEXTO_INVALIDO_25;6438299815;Fortaleza;3004.41;44;Roupas;28-05-2024;2.4
+490;Ana Silva;usuario489@empresa.com.br;TEXTO_INVALIDO_99;8423814481;Recife;963.01;1;Alimentos;07-06-2024;9.1
+228;Juliana Lima;usuario227@empresa.com.br;TEXTO_INVALIDO_53;;Curitiba;60059.36;20;Esportes;17-12-2024;4.0
+470;Gabriel Ribeiro;usuario469@empresa.com.br;42456813522;5806195714;Salvador;4970.73;23;Livros;2024-08-11;4.8
+459;Felipe Carvalho;usuario458@empresa.com.br;;3237656262;Recife;4083.73;45;Livros;18-01-2024;5.9
+175;Bruno Araújo;email_invalido_174;TEXTO_INVALIDO_62;(11) 96877-6004;Rio de Janeiro;4210.55;35;Eletrônicos;2024-09-16;8.1
+176;Juliana Lima;usuario175@empresa.com.br;TEXTO_INVALIDO_70;7612862866;Belo Horizonte;3863.0;30;Eletrônicos;2024-12-05;9.6
+461;Camila Rodrigues;usuario460@empresa.com.br;TEXTO_INVALIDO_97;;Manaus;3648.84;;Livros;2024-05-27;9.4
+244;Larissa Gomes;usuario243@empresa.com.br;92227450614;9562384841;Curitiba;844.74;4;Eletrônicos;;4.8
+200;Fernanda Costa;;TEXTO_INVALIDO_10;(11) 93975-4148;Porto Alegre;618.59;50;Roupas;23-08-2024;0.9
+387;Ricardo Almeida;email_invalido_386;TEXTO_INVALIDO_1;(11) 94251-2813;São Paulo;1662.76;1864;Livros;2024-03-01;5.5
+169;Ana Silva;email_invalido_168;94362883022;9761206076;Fortaleza;1935.52;34;Alimentos;2024-09-06;
+481;Camila Rodrigues;usuario480@empresa.com.br;;(11) 97805-1330;;767.72;13;Alimentos;2024-01-12;4.6
+5;João Pereira;usuario398@empresa.com.br;TEXTO_INVALIDO_91;;Manaus;1543.85;35;Esportes;2024-02-22;1.0
+148;;usuario147@empresa.com.br;TEXTO_INVALIDO_48;(11) 95631-5890;Brasília;3206.57;46;Alimentos;2024-05-03;8.1
+33;Natália Rocha;usuario32@empresa.com.br;TEXTO_INVALIDO_55;(11) 94683-3441;Belo Horizonte;1544.98;19;Livros;2024-05-19;4.9
+229;João Pereira;;TEXTO_INVALIDO_84;(11) 95206-1573;Rio de Janeiro;2726.69;1;Eletrônicos;2024-05-30;4.4
+379;Ricardo Almeida;usuario378@empresa.com.br;;(11) 97968-3346;Rio de Janeiro;3169.27;37;Esportes;2024-03-19;7.9
+301;Ana Silva;usuario300@empresa.com.br;TEXTO_INVALIDO_54;2411574423;Rio de Janeiro;4756.59;6;Livros;2024-10-31;3.3
+116;Maria Oliveira;usuario115@empresa.com.br;63834943165;(11) 98039-4470;Salvador;2893.89;22;Eletrônicos;;8.4
+114;Felipe Carvalho;usuario113@empresa.com.br;242.903.311-36;7743417981;Manaus;3523.23;33;Eletrônicos;2024-07-29;9.9
+50;Felipe Carvalho;usuario49@empresa.com.br;68434863125;;Recife;2263.26;30;Eletrônicos;2024-05-10;1.5
+163;Carlos Santos;usuario162@empresa.com.br;TEXTO_INVALIDO_76;(11) 98381-8493;Recife;2656.52;38;Esportes;2024-12-20;7.3
+237;Beatriz Cardoso;;933.710.889-58;(11) 92007-2483;Belo Horizonte;3184.3;800;Livros;2024-10-22;2.1
+386;;usuario385@empresa.com.br;463.109.203-65;(11) 92388-9668;Belo Horizonte;44.48;31;Alimentos;2024-10-01;1.1
+313;Larissa Gomes;usuario312@empresa.com.br;TEXTO_INVALIDO_20;1591728242;Brasília;42.87;19;Eletrônicos;2024-07-31;6.6
+67;;usuario66@empresa.com.br;TEXTO_INVALIDO_23;8235656521;Brasília;324.87;19;Roupas;2024-06-07;9.9
+213;Bruno Araújo;email_invalido_212;12814963909;8742949959;Brasília;90908.6;49;Eletrônicos;13-11-2024;8.7
+10;Ana Silva;usuario9@empresa.com.br;TEXTO_INVALIDO_31;(11) 98956-8886;Fortaleza;20.76;30;Esportes;2024-04-07;9.7
+107;João Pereira;usuario106@empresa.com.br;TEXTO_INVALIDO_46;(11) 91725-7547;Salvador;62.63;34;Esportes;2024-08-25;5.9
+209;;usuario208@empresa.com.br;TEXTO_INVALIDO_36;3455054143;Brasília;1841.74;20;Livros;2024-02-09;7.9
+1;Maria Oliveira;usuario2@empresa.com.br;TEXTO_INVALIDO_49;(11) 96977-3664;Curitiba;3420.9;35;Roupas;2024-11-23;2.2
+140;Maria Oliveira;usuario139@empresa.com.br;58882934852;(11) 91731-5313;Porto Alegre;317.58;6;Esportes;2024-04-26;8.4
+489;Lucas Ferreira;usuario488@empresa.com.br;673.502.486-59;6819644762;Salvador;4212.53;18;Livros;2024-05-08;5.6
+492;Bruno Araújo;;TEXTO_INVALIDO_20;4654772856;Rio de Janeiro;321.0;13;Eletrônicos;2024-06-11;1.7
+205;;usuario204@empresa.com.br;994.132.306-23;(11) 92617-1521;Fortaleza;3509.56;39;Eletrônicos;2024-09-08;8.3
+24;Amanda Dias;email_invalido_23;435.316.565-51;(11) 97211-5558;Fortaleza;106.72;23;Eletrônicos;2024-01-16;2.0
+257;Amanda Dias;;TEXTO_INVALIDO_69;(11) 91476-8947;Rio de Janeiro;2967.61;44;Roupas;2024-02-20;4.1
+142;Gabriel Ribeiro;usuario141@empresa.com.br;TEXTO_INVALIDO_19;6402580787;Rio de Janeiro;2764.75;1;Esportes;2024-02-27;1.5
+96;Fernanda Costa;;TEXTO_INVALIDO_75;(11) 97841-5836;Salvador;1236.19;22;Livros;2024-09-08;7.3
+359;Lucas Ferreira;usuario358@empresa.com.br;TEXTO_INVALIDO_26;(11) 98883-2310;Salvador;2212.47;49;Livros;;8.5
+224;;usuario223@empresa.com.br;13467990956;3119423746;Brasília;3010.07;1620;Esportes;2024-04-04;6.5
+111;Patrícia Mendes;email_invalido_110;58030810494;7488943393;Belo Horizonte;2438.48;12;Livros;2024-08-18;8.7
+353;Camila Rodrigues;usuario430@empresa.com.br;;;Porto Alegre;4064.3;9;Eletrônicos;2024-10-26;9.7
+294;Beatriz Cardoso;usuario293@empresa.com.br;21063016918;(11) 95089-9460;Belo Horizonte;3965.29;48;Roupas;2024-05-24;4.1
+192;Thiago Barbosa;usuario191@empresa.com.br;75066813465;6053489772;Recife;2438.23;4;Roupas;;4.8
+397;Camila Rodrigues;usuario396@empresa.com.br;TEXTO_INVALIDO_97;(11) 98308-4796;Fortaleza;477.52;12;Livros;2024-05-24;
+354;Gabriel Ribeiro;usuario353@empresa.com.br;TEXTO_INVALIDO_42;(11) 94105-4393;Fortaleza;1076.76;26;Eletrônicos;2024-02-03;2.8
+277;Natália Rocha;usuario276@empresa.com.br;612.899.846-88;(11) 92119-2623;São Paulo;4821.68;1;Eletrônicos;2024-12-28;7.0
+410;Felipe Carvalho;;742.609.199-11;(11) 96071-9964;Rio de Janeiro;856.89;37;Eletrônicos;2024-08-23;4.7
+316;Bruno Araújo;usuario315@empresa.com.br;TEXTO_INVALIDO_52;9078724755;Recife;3702.86;19;Esportes;2024-11-21;0.3
+444;Gabriel Ribeiro;usuario443@empresa.com.br;TEXTO_INVALIDO_60;;Fortaleza;4535.18;24;Esportes;2024-01-28;3.9
+482;Natália Rocha;usuario481@empresa.com.br;195.327.516-81;(11) 95659-9736;Fortaleza;74851.74;35;Livros;2024-07-22;4.5
+293;Gabriel Ribeiro;usuario292@empresa.com.br;182.942.898-72;(11) 97765-6451;Rio de Janeiro;2536.61;36;Livros;2024-11-24;6.3
+99;Camila Rodrigues;usuario98@empresa.com.br;506.180.482-61;(11) 94984-4700;Rio de Janeiro;3800.33;36;Eletrônicos;10-08-2024;3.3
+439;João Pereira;usuario438@empresa.com.br;TEXTO_INVALIDO_82;;Curitiba;2494.18;28;Eletrônicos;2024-11-23;
+222;Maria Oliveira;usuario221@empresa.com.br;897.699.812-79;(11) 97775-6299;Belo Horizonte;4480.02;21;Roupas;28-02-2024;6.3
+339;Ana Silva;email_invalido_338;203.121.951-96;(11) 92818-6544;Porto Alegre;1868.03;40;Eletrônicos;2024-03-07;1.9
+132;Fernanda Costa;usuario131@empresa.com.br;TEXTO_INVALIDO_68;(11) 99907-1319;Salvador;1726.73;18;Alimentos;23-05-2024;
+95;Rafael Martins;usuario94@empresa.com.br;TEXTO_INVALIDO_91;(11) 94921-6269;Fortaleza;1549.03;30;Livros;2024-04-14;4.1
+12;Patrícia Mendes;usuario11@empresa.com.br;833.421.344-43;(11) 95915-8491;Rio de Janeiro;81057.96;35;Alimentos;2024-02-05;3.7
+448;João Pereira;usuario447@empresa.com.br;TEXTO_INVALIDO_19;;Manaus;180.08;29;Alimentos;2024-08-22;9.8
+447;Ricardo Almeida;usuario446@empresa.com.br;TEXTO_INVALIDO_70;(11) 98194-3018;São Paulo;3290.75;35;Livros;2024-10-28;6.7
+498;Rafael Martins;usuario497@empresa.com.br;43833315876;3177379883;Porto Alegre;152.49;39;Esportes;2024-03-12;3.3
+343;Lucas Ferreira;usuario342@empresa.com.br;TEXTO_INVALIDO_83;;Curitiba;;910;Alimentos;2024-12-15;1.9
+391;Patrícia Mendes;usuario390@empresa.com.br;100.153.776-51;(11) 98734-5590;Rio de Janeiro;2461.52;43;;2024-06-18;8.1
+418;Lucas Ferreira;usuario417@empresa.com.br;TEXTO_INVALIDO_13;1445869324;Manaus;3752.22;41;Esportes;2024-08-03;7.8
+263;Natália Rocha;usuario262@empresa.com.br;TEXTO_INVALIDO_97;6263212814;Porto Alegre;281.76;33;Eletrônicos;2024-09-29;4.5
+196;Fernanda Costa;usuario195@empresa.com.br;135.779.465-51;9310149998;Belo Horizonte;893.41;41;Livros;2024-06-07;4.8
+467;;;TEXTO_INVALIDO_29;(11) 99982-7849;Rio de Janeiro;266.64;29;Roupas;2024-05-04;8.0
+327;Larissa Gomes;usuario326@empresa.com.br;646.676.171-48;;Belo Horizonte;4392.61;21;Alimentos;2024-12-28;2.5
+312;;usuario311@empresa.com.br;254.973.806-75;9359156230;Rio de Janeiro;3052.18;36;Eletrônicos;15-04-2024;1.6
+76;Bruno Araújo;usuario75@empresa.com.br;479.627.675-23;(11) 98642-3007;Curitiba;;27;Roupas;2024-06-09;1.6
+20;Beatriz Cardoso;usuario19@empresa.com.br;TEXTO_INVALIDO_1;4803044105;Curitiba;2594.61;8;Livros;2024-10-31;7.6
+433;Patrícia Mendes;usuario432@empresa.com.br;TEXTO_INVALIDO_68;(11) 96134-6108;Belo Horizonte;659.0;29;Esportes;2024-02-05;1.6
+83;Felipe Carvalho;usuario167@empresa.com.br;90702041142;(11) 92194-6207;Belo Horizonte;805.26;23;Roupas;2024-05-30;7.5
+186;Felipe Carvalho;usuario185@empresa.com.br;TEXTO_INVALIDO_79;(11) 91590-6893;São Paulo;1386.92;26;Esportes;;9.2
+402;Fernanda Costa;usuario401@empresa.com.br;23174011758;(11) 95562-3370;Belo Horizonte;1603.39;27;Alimentos;2024-05-05;5.5
+357;Amanda Dias;usuario356@empresa.com.br;54144216947;4266296360;Fortaleza;128.23;16;Eletrônicos;2024-05-07;7.0
+292;Pedro Souza;usuario291@empresa.com.br;60253766520;3943119201;Curitiba;4549.85;17;Roupas;2024-03-23;6.3
+269;Ana Silva;;TEXTO_INVALIDO_87;7493077954;Salvador;289.68;46;Alimentos;25-06-2024;9.8
+47;Fernanda Costa;email_invalido_124;TEXTO_INVALIDO_5;(11) 97870-4678;Fortaleza;4131.73;44;Roupas;2024-01-24;0.7
+317;Pedro Souza;usuario316@empresa.com.br;25055039717;8909540656;Recife;;20;Eletrônicos;2024-10-24;8.9
+353;Beatriz Cardoso;usuario352@empresa.com.br;12569272442;;Curitiba;1200.32;1;Roupas;19-02-2024;8.3
+235;Patrícia Mendes;usuario234@empresa.com.br;TEXTO_INVALIDO_59;(11) 92070-8787;Brasília;3842.03;7;Eletrônicos;2024-06-03;4.0
+177;Larissa Gomes;email_invalido_176;679.679.775-28;2541015125;Brasília;1177.75;24;Livros;28-11-2024;7.0
+141;Thiago Barbosa;usuario140@empresa.com.br;TEXTO_INVALIDO_74;7340498236;São Paulo;4004.25;8;Livros;2024-04-18;1.3
+221;Carlos Santos;usuario220@empresa.com.br;44341855736;(11) 97481-1643;Recife;957.35;50;Livros;2024-01-28;9.0
+253;Pedro Souza;usuario252@empresa.com.br;276.747.151-49;5712834281;Manaus;579.76;5;Livros;2024-12-13;1.2
+440;Thiago Barbosa;usuario439@empresa.com.br;33737884315;(11) 96715-6426;Fortaleza;960.96;40;Livros;2024-06-26;9.7
+74;Juliana Lima;usuario74@empresa.com.br;12744446292;(11) 99938-5745;Porto Alegre;3428.1;4;Livros;2024-11-06;8.6
+65;;usuario64@empresa.com.br;844.723.640-64;(11) 95720-4893;São Paulo;3117.82;32;Eletrônicos;2024-03-14;0.0
+49;Felipe Carvalho;;TEXTO_INVALIDO_85;(11) 98504-1510;Brasília;548.73;6;Roupas;;6.3
+475;Gabriel Ribeiro;email_invalido_474;TEXTO_INVALIDO_67;(11) 91583-1130;Manaus;3370.0;12;Alimentos;2024-02-15;8.6
+44;Rafael Martins;usuario43@empresa.com.br;991.446.923-24;(11) 92233-3306;Curitiba;4899.91;24;Livros;;4.5
+90;Gabriel Ribeiro;usuario89@empresa.com.br;TEXTO_INVALIDO_58;9189503254;Recife;601.98;9;Roupas;2024-06-01;7.2
+128;Beatriz Cardoso;;TEXTO_INVALIDO_56;1561387824;Salvador;4161.18;15;Roupas;2024-02-25;1.6
+203;Bruno Araújo;usuario202@empresa.com.br;10828779668;5873637580;Brasília;2718.24;35;Livros;2024-10-10;5.3
+422;Bruno Araújo;email_invalido_421;TEXTO_INVALIDO_29;(11) 99772-5018;Fortaleza;1382.07;41;Eletrônicos;2024-03-03;
+468;Patrícia Mendes;usuario467@empresa.com.br;346.555.850-62;(11) 96766-9284;Salvador;2250.35;9;Roupas;2024-10-26;6.1
+383;;usuario382@empresa.com.br;TEXTO_INVALIDO_22;(11) 92385-5683;Brasília;;47;Livros;2024-09-29;4.1
+426;Amanda Dias;usuario425@empresa.com.br;TEXTO_INVALIDO_41;7903282246;Manaus;4098.52;33;Livros;2024-11-26;5.3
+306;Camila Rodrigues;usuario305@empresa.com.br;TEXTO_INVALIDO_24;(11) 92281-5248;Rio de Janeiro;;;Livros;2024-11-04;3.0
+19;Ricardo Almeida;usuario18@empresa.com.br;779.748.734-52;;Curitiba;1003.66;1001;Esportes;31-07-2024;5.8
+326;Fernanda Costa;usuario325@empresa.com.br;TEXTO_INVALIDO_32;(11) 97942-8401;;3107.44;4;Livros;2024-12-14;3.5
+153;João Pereira;usuario152@empresa.com.br;TEXTO_INVALIDO_22;;;2606.24;44;Alimentos;2024-04-06;9.1
+167;Patrícia Mendes;usuario166@empresa.com.br;;6126033644;Rio de Janeiro;2574.1;36;Roupas;2024-06-18;9.4
+229;Ricardo Almeida;email_invalido_228;TEXTO_INVALIDO_87;(11) 98774-1582;Brasília;4327.47;27;Eletrônicos;2024-12-13;5.4
+9;João Pereira;;67653831185;(11) 91887-2612;Salvador;966.03;12;Roupas;08-10-2024;
+214;;usuario213@empresa.com.br;560.582.123-52;(11) 99814-4471;Recife;3118.98;43;;2024-01-23;0.6
+183;Beatriz Cardoso;usuario182@empresa.com.br;TEXTO_INVALIDO_41;(11) 92746-3535;Manaus;2123.57;44;Roupas;2024-09-04;5.6
+151;Felipe Carvalho;;TEXTO_INVALIDO_65;(11) 97253-9680;São Paulo;4961.82;30;Roupas;2024-11-19;3.1
+424;João Pereira;usuario423@empresa.com.br;TEXTO_INVALIDO_62;1021537349;Porto Alegre;157.48;1548;Roupas;21-04-2024;
+137;Ana Silva;usuario136@empresa.com.br;169.458.362-23;5501759051;Fortaleza;2470.48;7;Esportes;2024-03-24;8.0
+278;João Pereira;email_invalido_277;67465009095;(11) 94728-7677;Salvador;688.2;36;Eletrônicos;25-05-2024;7.4
+13;Lucas Ferreira;usuario12@empresa.com.br;TEXTO_INVALIDO_84;(11) 95905-2697;Belo Horizonte;3714.66;14;Roupas;2024-09-15;9.1
+152;Juliana Lima;usuario151@empresa.com.br;882.262.601-21;(11) 98105-8035;Brasília;;1;Esportes;2024-11-16;2.3
+419;Rafael Martins;usuario418@empresa.com.br;67827212587;2699984810;Curitiba;3296.82;27;Eletrônicos;2024-01-08;
+415;Rafael Martins;usuario414@empresa.com.br;TEXTO_INVALIDO_21;7170940238;Manaus;;5;Esportes;2024-06-11;
+423;Maria Oliveira;;TEXTO_INVALIDO_27;(11) 99045-1359;Brasília;;21;Livros;2024-01-06;6.6
+104;Thiago Barbosa;usuario129@empresa.com.br;573.204.923-27;(11) 92010-4641;Fortaleza;3226.98;5;;;4.4
+190;Rafael Martins;usuario189@empresa.com.br;75604478845;(11) 99374-5591;Manaus;2121.65;;Roupas;22-09-2024;6.9
+454;;usuario453@empresa.com.br;TEXTO_INVALIDO_10;(11) 94955-9482;Recife;2734.25;17;Eletrônicos;2024-06-20;0.6
+313;Larissa Gomes;usuario312@empresa.com.br;TEXTO_INVALIDO_20;1591728242;Brasília;42.87;19;Eletrônicos;2024-07-31;6.6
+26;Pedro Souza;email_invalido_25;TEXTO_INVALIDO_88;4361393222;Fortaleza;;;Livros;2024-11-21;4.6
+188;Natália Rocha;usuario187@empresa.com.br;447.894.569-97;(11) 91448-8896;Rio de Janeiro;1109.71;27;Esportes;2024-05-14;0.9
+236;Thiago Barbosa;email_invalido_235;53233398222;(11) 98063-8132;Salvador;3316.44;37;Eletrônicos;2024-10-11;
+251;Juliana Lima;email_invalido_250;;(11) 94129-5896;Rio de Janeiro;433.46;9;Eletrônicos;2024-09-07;7.9
+63;Beatriz Cardoso;usuario62@empresa.com.br;29776878922;9814045133;Salvador;4231.0;49;Livros;11-08-2024;
+21;Larissa Gomes;usuario20@empresa.com.br;TEXTO_INVALIDO_58;7333678472;Curitiba;3890.6;29;Alimentos;2024-10-03;
+145;Larissa Gomes;usuario144@empresa.com.br;;2732526008;Recife;;4;Livros;;2.0
+238;Lucas Ferreira;usuario237@empresa.com.br;TEXTO_INVALIDO_92;9973421080;;646.5;36;Eletrônicos;2024-07-02;
+5;Rafael Martins;usuario24@empresa.com.br;TEXTO_INVALIDO_28;(11) 95198-7043;Manaus;3891.18;38;;2024-07-11;7.2
+497;Bruno Araújo;usuario496@empresa.com.br;;(11) 96483-6516;Rio de Janeiro;822.1;29;Livros;2024-07-23;2.4
+453;Larissa Gomes;usuario452@empresa.com.br;TEXTO_INVALIDO_72;4442828156;Fortaleza;644.69;32;Esportes;28-05-2024;2.5
+373;Patrícia Mendes;usuario372@empresa.com.br;TEXTO_INVALIDO_7;8342622550;Belo Horizonte;2417.38;48;Eletrônicos;2024-02-22;9.9
+315;Natália Rocha;;TEXTO_INVALIDO_92;9472515108;Recife;1575.34;34;Roupas;2024-04-15;6.2
+264;Maria Oliveira;email_invalido_263;TEXTO_INVALIDO_12;;Porto Alegre;;10;Roupas;2024-05-30;6.8
+102;Beatriz Cardoso;usuario101@empresa.com.br;TEXTO_INVALIDO_85;(11) 95839-5037;Rio de Janeiro;3921.61;24;Eletrônicos;2024-05-18;
+465;;usuario464@empresa.com.br;619.554.215-75;;Manaus;2085.69;10;;2024-07-27;3.7
+303;Rafael Martins;usuario302@empresa.com.br;TEXTO_INVALIDO_40;3592071203;Rio de Janeiro;2453.22;37;Eletrônicos;2024-11-10;6.3
+363;Larissa Gomes;usuario362@empresa.com.br;TEXTO_INVALIDO_22;1381708520;Salvador;1055.53;1;Livros;;
+173;Thiago Barbosa;usuario172@empresa.com.br;37246635361;(11) 99397-3333;Curitiba;581.97;4;Esportes;2024-05-28;2.5
+4;Carlos Santos;usuario3@empresa.com.br;;(11) 95386-2084;Manaus;3280.64;30;Roupas;2024-05-14;4.3
+77;Lucas Ferreira;usuario76@empresa.com.br;;(11) 98491-4944;Salvador;64067.82;44;Esportes;;
+41;Natália Rocha;usuario40@empresa.com.br;279.180.724-58;6329323383;Belo Horizonte;2303.26;30;Esportes;2024-06-25;3.0
+486;Larissa Gomes;usuario485@empresa.com.br;31164918741;(11) 98763-1160;Belo Horizonte;;13;Eletrônicos;2024-02-01;5.9
+455;Patrícia Mendes;usuario454@empresa.com.br;TEXTO_INVALIDO_8;(11) 92194-1579;Rio de Janeiro;3066.04;9;Eletrônicos;2024-04-25;4.3
+389;Pedro Souza;usuario388@empresa.com.br;TEXTO_INVALIDO_24;(11) 92884-5317;Curitiba;2374.73;47;Roupas;2024-11-18;2.3
+273;Camila Rodrigues;usuario272@empresa.com.br;TEXTO_INVALIDO_46;;Rio de Janeiro;924.41;35;Alimentos;2024-06-03;7.0
+443;Gabriel Ribeiro;usuario442@empresa.com.br;29663079358;6151841907;Recife;1493.7;12;Livros;2024-12-21;9.3
+480;Thiago Barbosa;usuario479@empresa.com.br;TEXTO_INVALIDO_5;3261538155;Brasília;64154.49;1793;Roupas;;8.1
+403;Thiago Barbosa;usuario402@empresa.com.br;80531269001;(11) 94593-2429;São Paulo;1818.37;8;Alimentos;2024-03-12;1.4
+58;;usuario57@empresa.com.br;16235922577;;Rio de Janeiro;460.58;38;Eletrônicos;2024-11-29;6.1
+187;Thiago Barbosa;usuario186@empresa.com.br;41252363232;6130446648;Manaus;58751.74;33;Eletrônicos;2024-10-02;5.7
+274;Bruno Araújo;usuario273@empresa.com.br;;(11) 97111-8944;Belo Horizonte;1113.36;40;Esportes;2024-12-25;1.1
+172;Lucas Ferreira;usuario171@empresa.com.br;548.490.504-94;;Curitiba;3989.45;10;Alimentos;11-10-2024;0.4
+365;Camila Rodrigues;;;(11) 98949-2651;;3329.96;;Eletrônicos;2024-05-16;4.7
+243;Lucas Ferreira;usuario242@empresa.com.br;TEXTO_INVALIDO_37;(11) 93077-9283;Porto Alegre;1383.33;39;Esportes;2024-07-08;2.6
+400;Ana Silva;usuario399@empresa.com.br;;(11) 93414-6788;Curitiba;3436.96;32;Eletrônicos;2024-05-24;6.2
+54;João Pereira;usuario190@empresa.com.br;TEXTO_INVALIDO_34;(11) 95306-4885;Manaus;2125.47;24;Alimentos;2024-10-21;8.1
+258;Maria Oliveira;usuario257@empresa.com.br;69659195303;(11) 98454-3917;Belo Horizonte;1799.37;3;Eletrônicos;26-08-2024;1.7
+231;João Pereira;usuario230@empresa.com.br;;(11) 92517-8270;Brasília;1707.18;20;Roupas;21-09-2024;1.3
+411;Fernanda Costa;usuario410@empresa.com.br;TEXTO_INVALIDO_63;;Fortaleza;3406.12;40;Alimentos;2024-08-18;8.8
+462;Natália Rocha;usuario461@empresa.com.br;490.578.863-40;(11) 91248-5598;Porto Alegre;2718.59;40;Alimentos;2024-11-07;
+310;Pedro Souza;usuario309@empresa.com.br;TEXTO_INVALIDO_78;3012051673;Fortaleza;3368.81;11;Alimentos;04-09-2024;2.0
+60;Patrícia Mendes;;TEXTO_INVALIDO_37;(11) 93463-6461;Belo Horizonte;3283.71;46;Alimentos;2024-06-17;6.7
+325;Larissa Gomes;usuario324@empresa.com.br;162.425.575-80;(11) 98932-1473;Curitiba;;7;Esportes;17-10-2024;0.8
+380;Pedro Souza;;212.800.661-62;;Salvador;740.18;7;Roupas;04-03-2024;7.3
+133;Natália Rocha;usuario132@empresa.com.br;TEXTO_INVALIDO_13;(11) 94951-5366;São Paulo;2882.7;12;Esportes;2024-07-02;0.3
+491;Ana Silva;usuario490@empresa.com.br;;(11) 98843-7525;;3130.1;46;Esportes;2024-08-30;6.5
+156;Ricardo Almeida;;78432247982;(11) 91044-1208;Rio de Janeiro;754.23;47;Alimentos;2024-05-31;0.5
+28;Camila Rodrigues;usuario27@empresa.com.br;TEXTO_INVALIDO_25;;Brasília;2385.7;2;Roupas;2024-12-05;4.7
+395;Pedro Souza;usuario394@empresa.com.br;221.275.329-15;(11) 95781-1640;Porto Alegre;3955.2;14;Eletrônicos;2024-07-07;9.5
+217;;usuario216@empresa.com.br;255.449.502-94;(11) 97262-9531;Manaus;2092.49;20;Alimentos;30-11-2024;5.4
+206;Bruno Araújo;usuario205@empresa.com.br;TEXTO_INVALIDO_54;7944675764;Rio de Janeiro;;7;Esportes;2024-12-02;6.3
+344;Thiago Barbosa;usuario343@empresa.com.br;;(11) 96679-7616;Manaus;;10;Roupas;2024-08-30;5.9
+493;Bruno Araújo;usuario492@empresa.com.br;TEXTO_INVALIDO_52;(11) 92007-2064;Recife;871.2;45;Roupas;2024-01-02;5.6
+249;Felipe Carvalho;usuario248@empresa.com.br;TEXTO_INVALIDO_92;(11) 91571-2194;Porto Alegre;;1;Livros;2024-07-19;5.2
+6;João Pereira;usuario5@empresa.com.br;103.839.996-43;4272602734;Rio de Janeiro;3198.36;49;Esportes;2024-09-07;
+233;Felipe Carvalho;usuario232@empresa.com.br;655.458.662-50;(11) 95641-5011;Porto Alegre;2223.8;44;Livros;;1.8
+175;Bruno Araújo;email_invalido_174;TEXTO_INVALIDO_62;(11) 96877-6004;Rio de Janeiro;4210.55;35;Eletrônicos;2024-09-16;8.1
+494;Maria Oliveira;usuario493@empresa.com.br;31863796123;6092366152;São Paulo;1095.45;47;Alimentos;2024-04-07;7.4
+260;Ana Silva;usuario259@empresa.com.br;;3165592658;Fortaleza;4108.24;36;Livros;31-05-2024;10.0
+295;Natália Rocha;usuario294@empresa.com.br;TEXTO_INVALIDO_72;3691344010;Brasília;852.09;17;Alimentos;2024-01-08;4.4
+66;Ricardo Almeida;usuario65@empresa.com.br;;3380064537;Brasília;69344.07;23;Alimentos;2024-02-23;7.4
+164;Felipe Carvalho;usuario163@empresa.com.br;65325151207;(11) 95067-5482;Salvador;675.53;48;Esportes;2024-10-10;2.0
+83;Amanda Dias;usuario82@empresa.com.br;TEXTO_INVALIDO_28;(11) 99824-5442;Porto Alegre;2938.28;34;Roupas;;7.2
+7;Lucas Ferreira;usuario6@empresa.com.br;680.180.187-72;1540137296;Recife;3036.9;49;Roupas;2024-12-09;4.4
+414;;usuario413@empresa.com.br;96981983850;(11) 93322-2134;Rio de Janeiro;4357.73;17;Eletrônicos;2024-06-24;3.0
+412;Carlos Santos;usuario411@empresa.com.br;940.674.108-29;6543345069;Fortaleza;4372.05;30;Livros;2024-02-25;9.2
+208;Patrícia Mendes;usuario207@empresa.com.br;TEXTO_INVALIDO_28;(11) 95162-6898;Brasília;;1082;Esportes;2024-01-04;2.2
+71;Lucas Ferreira;usuario441@empresa.com.br;TEXTO_INVALIDO_99;(11) 92409-5434;Curitiba;1461.1;1226;Livros;2024-02-20;9.2
+336;Lucas Ferreira;usuario335@empresa.com.br;TEXTO_INVALIDO_19;(11) 96057-6618;São Paulo;731.56;36;Livros;2024-11-23;7.9
+52;Rafael Martins;usuario51@empresa.com.br;965.669.476-24;3465740756;Recife;3071.73;;Alimentos;;7.6
+376;Gabriel Ribeiro;usuario375@empresa.com.br;433.165.830-78;(11) 91323-7451;Recife;329.02;42;Roupas;2024-04-02;7.0
+352;Camila Rodrigues;usuario351@empresa.com.br;118.721.202-32;(11) 99759-7403;São Paulo;1796.85;;Roupas;21-11-2024;6.4
+178;Camila Rodrigues;usuario177@empresa.com.br;TEXTO_INVALIDO_49;4588312351;Fortaleza;2035.15;31;Eletrônicos;25-03-2024;5.1
+43;Juliana Lima;usuario42@empresa.com.br;TEXTO_INVALIDO_93;5464285982;São Paulo;459.77;12;Esportes;2024-09-13;8.3
+413;Patrícia Mendes;;77020256329;(11) 98802-2873;São Paulo;736.11;39;Eletrônicos;2024-08-08;2.1
+239;;usuario238@empresa.com.br;TEXTO_INVALIDO_81;(11) 97271-7652;Recife;703.95;24;Roupas;2024-03-05;0.7
+55;Gabriel Ribeiro;email_invalido_54;43087016158;(11) 96802-2180;São Paulo;398.53;26;Livros;2024-06-15;9.5
+428;Maria Oliveira;usuario427@empresa.com.br;TEXTO_INVALIDO_88;2374911007;Brasília;2111.97;21;Roupas;2024-11-25;5.8
+265;Gabriel Ribeiro;usuario264@empresa.com.br;TEXTO_INVALIDO_38;(11) 91361-4806;Recife;1720.53;38;Esportes;2024-06-04;9.0
+350;Carlos Santos;usuario349@empresa.com.br;TEXTO_INVALIDO_36;7604532467;Rio de Janeiro;1094.1;36;Alimentos;15-06-2024;1.6
+257;Amanda Dias;;TEXTO_INVALIDO_69;(11) 91476-8947;Rio de Janeiro;2967.61;44;Roupas;2024-02-20;4.1
+84;Ana Silva;usuario83@empresa.com.br;TEXTO_INVALIDO_21;(11) 98793-8822;Porto Alegre;4540.61;35;Eletrônicos;2024-03-31;0.4
+92;Carlos Santos;email_invalido_91;TEXTO_INVALIDO_30;2377246195;Belo Horizonte;2073.67;38;Roupas;2024-09-10;
+216;Amanda Dias;usuario215@empresa.com.br;TEXTO_INVALIDO_6;(11) 99673-5995;Fortaleza;;20;Esportes;11-05-2024;8.9
+134;Natália Rocha;email_invalido_133;TEXTO_INVALIDO_64;(11) 93876-9035;;109.44;40;Roupas;2024-06-14;
+18;Larissa Gomes;usuario17@empresa.com.br;84284273440;(11) 97888-7211;Belo Horizonte;2744.21;1087;Esportes;2024-08-14;2.1
+247;Pedro Souza;usuario246@empresa.com.br;134.124.734-21;;Curitiba;3543.29;9;Esportes;2024-02-26;2.5
+421;Larissa Gomes;email_invalido_420;TEXTO_INVALIDO_51;3374711080;Curitiba;;1715;Esportes;2024-02-10;0.3
+346;Thiago Barbosa;usuario345@empresa.com.br;TEXTO_INVALIDO_73;4960579149;Salvador;4569.62;25;Livros;;4.7
+199;Felipe Carvalho;usuario198@empresa.com.br;14948443592;1095051435;Porto Alegre;3638.26;32;Livros;2024-07-09;7.9
+160;Rafael Martins;usuario159@empresa.com.br;TEXTO_INVALIDO_10;2377111768;Porto Alegre;3220.15;30;Esportes;2024-08-16;9.8
+146;Beatriz Cardoso;usuario145@empresa.com.br;131.347.481-72;(11) 93909-8775;Salvador;1300.71;2;Roupas;2024-04-19;6.5
+78;Bruno Araújo;usuario77@empresa.com.br;16015452279;(11) 94189-6939;Rio de Janeiro;2753.79;40;Eletrônicos;2024-06-22;3.7
+218;Lucas Ferreira;usuario217@empresa.com.br;TEXTO_INVALIDO_18;(11) 93378-3589;Recife;928.83;2;Livros;2024-11-22;2.7
+93;Beatriz Cardoso;usuario92@empresa.com.br;67622675540;(11) 97167-4012;Brasília;4289.13;4;Livros;04-05-2024;3.3
+265;Juliana Lima;email_invalido_334;;4611120314;Belo Horizonte;2110.82;16;Eletrônicos;;4.4
+197;Lucas Ferreira;usuario196@empresa.com.br;410.110.100-76;4641902461;Brasília;2464.74;50;Alimentos;2024-10-07;4.1
+174;Patrícia Mendes;usuario173@empresa.com.br;TEXTO_INVALIDO_31;(11) 92143-4170;Brasília;3470.36;21;Roupas;;2.2
+48;Fernanda Costa;usuario47@empresa.com.br;TEXTO_INVALIDO_15;1110724913;;1625.62;;Esportes;17-08-2024;5.1
+223;Larissa Gomes;usuario222@empresa.com.br;663.489.144-31;1644630523;Belo Horizonte;;29;Roupas;13-04-2024;
+155;Camila Rodrigues;usuario154@empresa.com.br;811.802.745-11;(11) 92654-9524;Manaus;4494.12;19;Eletrônicos;2024-05-14;9.7
+109;Pedro Souza;usuario108@empresa.com.br;TEXTO_INVALIDO_43;(11) 98570-4798;Belo Horizonte;1983.96;29;Livros;;2.8
+23;Thiago Barbosa;usuario22@empresa.com.br;TEXTO_INVALIDO_78;3096929657;Brasília;66806.48;11;Roupas;2024-07-20;6.6
+97;Thiago Barbosa;usuario96@empresa.com.br;TEXTO_INVALIDO_70;5111301175;Rio de Janeiro;3824.05;15;Roupas;;3.7
+256;Ana Silva;usuario255@empresa.com.br;642.197.733-56;3179870948;Curitiba;3985.1;31;Roupas;26-11-2024;2.1
+71;;email_invalido_70;TEXTO_INVALIDO_72;(11) 95264-8311;Manaus;2461.09;29;Livros;2024-06-12;7.1
+118;Maria Oliveira;usuario117@empresa.com.br;;(11) 93174-4705;Brasília;84779.86;28;Livros;2024-02-22;
+331;Thiago Barbosa;usuario330@empresa.com.br;TEXTO_INVALIDO_59;;São Paulo;4223.26;34;Alimentos;24-04-2024;
+40;Rafael Martins;usuario39@empresa.com.br;;;Porto Alegre;2175.52;7;Alimentos;29-01-2024;3.7
+469;João Pereira;;31402886135;(11) 94245-3947;São Paulo;3829.89;7;Eletrônicos;26-03-2024;1.3
+204;Thiago Barbosa;usuario203@empresa.com.br;;9670335754;Manaus;3294.86;34;Esportes;2024-07-28;1.1
+385;João Pereira;usuario384@empresa.com.br;36906899762;;Fortaleza;4666.23;3;Esportes;04-01-2024;3.3
+307;Beatriz Cardoso;usuario306@empresa.com.br;;(11) 94126-2833;Curitiba;3246.63;41;Esportes;2024-08-25;4.2

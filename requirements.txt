@@ -1,0 +1,7 @@
+pandas
+plotly
+jinja2
+click
+tqdm
+chardet
+pytest
