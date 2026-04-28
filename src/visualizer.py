@@ -45,6 +45,7 @@ def grafico_scores(scores_colunas: list[dict]) -> str:
         xaxis=dict(title="Coluna", tickangle=-45),
         plot_bgcolor="rgba(0,0,0,0)",
         paper_bgcolor="rgba(0,0,0,0)",
+        font=dict(color="#f1f5f9"),
         margin=dict(b=120),
         height=450,
     )
@@ -72,7 +73,7 @@ def heatmap_nulos(perfis: list[dict]) -> str:
             textfont={"size": 13},
             zmin=0,
             zmax=100,
-            colorbar=dict(title="% Nulos"),
+            colorbar=dict(title=dict(text="% Nulos", font=dict(color="#f1f5f9")), tickfont=dict(color="#f1f5f9")),
         )
     )
 
@@ -83,6 +84,7 @@ def heatmap_nulos(perfis: list[dict]) -> str:
         margin=dict(b=120, t=60),
         plot_bgcolor="rgba(0,0,0,0)",
         paper_bgcolor="rgba(0,0,0,0)",
+        font=dict(color="#f1f5f9"),
     )
 
     return _plotly_to_html(fig)
@@ -118,6 +120,7 @@ def histogramas_numericos(df: pd.DataFrame, perfis: list[dict]) -> list[str]:
             yaxis=dict(title="Frequencia"),
             plot_bgcolor="rgba(0,0,0,0)",
             paper_bgcolor="rgba(0,0,0,0)",
+            font=dict(color="#f1f5f9"),
             height=350,
             margin=dict(t=50),
         )
@@ -158,6 +161,7 @@ def barras_categoricas(df: pd.DataFrame, perfis: list[dict]) -> list[str]:
             yaxis=dict(autorange="reversed"),
             plot_bgcolor="rgba(0,0,0,0)",
             paper_bgcolor="rgba(0,0,0,0)",
+            font=dict(color="#f1f5f9"),
             height=300,
             margin=dict(l=200, t=50),
         )
